@@ -18,8 +18,6 @@ buttons:
     link: "https://victorbotelho.com.br"
   - label: "Site Disfox"
     link: "https://disfox.js.org"
-  - label: "Site Victor Botelho A."
-    link: "https://victorbotelho.com.br"
 ---
 
 # Recap 2026
