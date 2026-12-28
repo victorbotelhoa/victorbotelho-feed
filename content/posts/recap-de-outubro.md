@@ -5,7 +5,7 @@ description: "RECAP DE OUTUBRO - Victor Botelho"
 date: "2026-11-05"
 category: recap
 banner: "images/posts/out-recap.png"
-featured: true
+featured: false
 draft: false
 badges:
 tags:
